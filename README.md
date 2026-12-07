@@ -74,8 +74,8 @@ Errores estándar entre paréntesis. *** p < 0.001. n = 260.
 Requiere Python 3.13 (o 3.10+).
 
 ```bash
-git clone https://github.com/<usuario>/<repositorio>.git
-cd <repositorio>
+git clone https://github.com/maununezv/Proyecto-Econometria-NVIDIA.git
+cd Proyecto-Econometria-NVIDIA
 pip install -r requirements.txt
 
 python codigo/00_verificar_entorno.py
