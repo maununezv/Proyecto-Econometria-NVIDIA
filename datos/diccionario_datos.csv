@@ -1,0 +1,9 @@
+archivo,variable,descripcion,ticker,unidad
+datos/raw/precios_originales.csv,Date,Fecha de cotizacion (diaria),,AAAA-MM-DD
+datos/raw/precios_originales.csv,NVDA,Precio de cierre ajustado de NVIDIA,NVDA,USD
+datos/raw/precios_originales.csv,NASDAQ,Nivel de cierre ajustado del Nasdaq-100,^NDX,puntos
+datos/raw/precios_originales.csv,SOX,Nivel de cierre ajustado del PHLX Semiconductor Index,^SOX,puntos
+datos/processed/rendimientos_semanales.csv,fecha,Ultimo dia habil de la semana,,AAAA-MM-DD
+datos/processed/rendimientos_semanales.csv,r_NVDA,Rendimiento logaritmico semanal de NVIDIA (variable dependiente),NVDA,%
+datos/processed/rendimientos_semanales.csv,r_NASDAQ,Rendimiento logaritmico semanal del Nasdaq-100,^NDX,%
+datos/processed/rendimientos_semanales.csv,r_SOX,Rendimiento logaritmico semanal del PHLX Semiconductor Index,^SOX,%
